@@ -1,0 +1,8 @@
+﻿parameter,value
+input_file,/mnt/data/work_github/project_v3/data/comsol_36cases.csv
+rho,1.2043
+mu,1.85e-05
+K_used,1.6678559986874966
+U_used,2.414
+pressure_correction,f_v3 = 64/Re + K_used*D/L
+temperature_correction,Tout_v3 = Tamb + (Tin-Tamb)*theta_python^U_used

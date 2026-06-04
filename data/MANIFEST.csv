@@ -1,0 +1,13 @@
+﻿file,description
+MANIFEST.csv,文件清单
+README.md,data 文件夹说明
+comsol_36cases.csv,COMSOL 36 组高保真结果
+figure_error_metrics.csv,绘图用误差指标
+python_baseline_results.csv,Python 一维物理模型计算结果
+v3_fitted_params.csv,v3 拟合参数
+v3_leaveout_metrics.csv,leave-one-out 总体指标
+v3_leaveout_predictions.csv,leave-one-out 预测明细
+v3_leaveout_validation.xlsx,leave-one-out Excel 汇总
+v3_results.csv,v3 残差修正结果
+v3_results.xlsx,v3 结果 Excel 汇总
+v3_summary_metrics.csv,总体误差指标
